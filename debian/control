@@ -4,7 +4,6 @@ Priority: optional
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
 Uploaders:
  Reinhard Tartler <siretart@tauware.de>,
- Balint Reczey <balint@balintreczey.hu>,
  James Cowgill <jcowgill@debian.org>,
  Sebastian Ramacher <sramacher@debian.org>,
 Rules-Requires-Root: no
