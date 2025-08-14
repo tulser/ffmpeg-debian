@@ -63,6 +63,7 @@ CONFIG := --prefix=/usr \
 	--enable-libvidstab \
 	--enable-libvorbis \
 	--enable-libvpx \
+	--enable-libvvenc \
 	--enable-libwebp \
 	--enable-libx265 \
 	--enable-libxml2 \

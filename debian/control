@@ -169,6 +169,8 @@ Build-Depends:
  libvpx-dev,
 # autodetected: vulkan
  libvulkan-dev [linux-any],
+# --enable-libvvenc
+ libvvenc-dev,
 # --enable-libwebp
  libwebp-dev,
 # --enable-libx264
